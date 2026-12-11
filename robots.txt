@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /*?n=
+
+Sitemap: https://happynewyear2027.ct.ws/sitemap.xml

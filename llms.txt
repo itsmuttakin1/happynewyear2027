@@ -1,0 +1,11 @@
+# Happy New Year 2027 Wishes With Name
+> Free interactive New Year 2027 greeting card and animated wish generator with custom 3D gold names, fireworks, music, and multi-language support.
+
+## Website URL
+- Main App: https://happynewyear2027.ct.ws/
+
+## Core Features
+- Create personalized 3D gold animated Happy New Year 2027 wishes with any name.
+- 9 interactive HTML5 canvas animations: Sparkler Name, Royal Fireworks, Galaxy Stars, Midnight Countdown, Sky Lanterns, Golden Luxe, Neon City, Magic Gift, and Aurora Snow.
+- Multi-language support: English, Bengali (বাংলা), Hindi (हिंदी), Urdu (اردو), Roman Urdu, Arabic (العربية), and Spanish (Español).
+- One-click viral sharing for WhatsApp, Facebook, Telegram, and X.
